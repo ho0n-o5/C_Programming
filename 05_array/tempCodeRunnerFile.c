@@ -1,0 +1,1 @@
+strcmp(str3, str4)
